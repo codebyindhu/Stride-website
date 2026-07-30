@@ -39,7 +39,7 @@ export function Footer() {
             <div className="h-px w-16 bg-gradient-to-r from-[#C9A96E] to-transparent" />
             {/* Owner */}
             <p className="text-xs font-medium tracking-wider text-[#C9A96E]">
-              Owned by Indhu & Krishna
+              Owned and Developped by Indhu & Krishna
             </p>
           </div>
 
