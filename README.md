@@ -1,6 +1,6 @@
 # 🚀 Stride – Premium Digital Services
 
-Stride is a modern, premium digital services website built with **Next.js**, **React**, **Tailwind CSS**, and **TypeScript**. It offers businesses and individuals a professional platform to explore digital solutions including website development, design, branding, and more.
+Stride is a modern, premium digital services website built with **Next.js**, **React**, **Tailwind CSS**, and **TypeScript**. It offers businesses and individuals a professional platform to explore digital solutions including website development, design, branding, and more.. 
 
 ## 🌐 Live Demo
 
